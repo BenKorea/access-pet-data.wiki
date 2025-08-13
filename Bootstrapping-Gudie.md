@@ -1,12 +1,24 @@
+<!-- wiki/bootstrapping-guide.md -->
 <!-- USER-GUIDE: 이 문서는 사용자 전용 Guide입니다. -->
 
-# 프로젝트 부트스트랩 가이드
+# Prerequisites (전제조건)
 
-## 사전설치
-pyenv
-pyenv-win (Windows only)
+## 필수 전제조건
+- **Git**: 프로젝트 및 wiki 서브모듈 클론에 반드시 필요합니다.
+	- WSL2/리눅스: `sudo apt install git`
+	- Windows: [Git for Windows](https://git-scm.com/download/win) 설치
+	- macOS: `brew install git` 또는 Xcode Command Line Tools
 
-## 1. 템플릿 클론
+## 권장 전제조건
+- **Python 3.8 이상** (venv, pip 사용)
+- **pyenv** (버전 관리, 선택)
+- **VS Code** (권장 에디터)
+- **pip** (패키지 설치)
+
+
+
+
+## Clone Template (템플릿 클론)
 - 이 template github 버전관리는 submodule로 wiki를 포함하고 있습니다.
 -  따라서 아래의 명령으로 한번에 clone하는 것이 편리합니다.
 ```
@@ -15,14 +27,14 @@ git clone --recurse-submodules https://github.com/RPythonStudy/rpy-quarto-templa
 - 하지만 head가 detached 상태가 되어 특정 커밋을 가리키지 않게 됩니다.
 - master branch로 checkout하여 사용하시면 됩니다.
 
-## 0. 파이썬 버전확인 및 pyenv로 설치
+## Python Version Check & Install (파이썬 버전확인 및 설치)
 - 사용자 환경이 pyenv(pyenv-win)으로 버전관리가 되고 있다고 가정합니다.
 - .python-version 파일의 버전을 확인하고 없다면 pyenv(pyenv-win)으로 설치합니다.
 ```bash
 pyenv install 3.13.5
 ```
 
-## 파이썬 가상환경 설정
+## Python Virtual Environment Setup (파이썬 가상환경 설정)
 - 프로젝트 폴더에서 아래 명령을 실행하여 가상환경을 생성하고 활성화합니다.
 - 이 과정은 Python 3.8 이상에서만 작동합니다.
 ```bash
@@ -34,7 +46,7 @@ pip install -r requirements.txt
 ```cmd
 .venv\Scripts\activate
 ```
-## 파이썬 경로 설정
+## Python Path Configuration (파이썬 경로 설정)
 - 자동화 스크립트로 src 폴더의 절대경로를 추출하도록 하였습니다.
 - 가상환경의 `site-packages` 폴더에 `project_paths.pth` 파일을 생성하여 src 폴더의 절대경로를 추가하도록 하였습니다.
 - 이는 운영체제와 IDE에 무관하게 파이썬 import 경로에 적용됩니다.
