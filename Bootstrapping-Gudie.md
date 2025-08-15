@@ -15,6 +15,21 @@
 - **pip** (패키지 설치)
 - **R 4.5.1** (renv 사용)
 
+# R & Quarto 프로젝트
+- RStudio를 열고 혹시 특정프르젝트가 열려있으면 닫고, 생성하고자 하는 프로젝트 폴더 상위로 이동 (즉 projects 폴더) 
+- 클론
+- 해당 프로젝트로 이동
+- Rproj의 이름을 자신의 프로젝트 이름으로 변경
+- RStudio에서 변경된 이름의 프로젝트를 열어주고
+- R console에서 renv::restore() 실행
+- 1번 Activate로 진행
+- 다시한번 renv::restore() 실행
+- .env.example에서 rpy-quarto-template로 된 것들을 자신의 project_name으로 변경
+- .env.example 복사하여 .env 파일로 변경
+- logs 폴더 생성
+- index.qmd를 열어서 setup 청크 실행
+- 로그가 잘 작동하면 성공
+-
 
 # Repository Cloning
 ## Cloning with Wiki
@@ -30,6 +45,11 @@ git clone --recurse-submodules https://github.com/RPythonStudy/rpy-quarto-templa
 - Wiki 문서 없이 template만 clone하려면 아래의 clone 명령을 이용할 수 있습니다.
 ```
 git clone https://github.com/RPythonStudy/rpy-quarto-template.git <프로젝트-폴더>
+```
+
+# 프로젝트 폴더 진입
+```bash
+cd <프로젝트-폴더>
 ```
 
 # Python 가상환경설치
