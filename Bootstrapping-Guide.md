@@ -1,4 +1,4 @@
-<!-- wiki/bootstrapping-guide.md -->
+<!-- wiki/Bootstrapping-Guide.md -->
 <!-- USER-GUIDE: 이 문서는 사용자 전용 Guide입니다. -->
 
 # Prerequisites (전제조건)
