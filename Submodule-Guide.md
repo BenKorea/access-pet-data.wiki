@@ -1,9 +1,15 @@
 <!-- USER-GUIDE: 이 문서는 사용자 전용 Guide입니다. -->
 
-# Wiki 서브모듈 사용 가이드
+# 문서목적
+이 문서는 사용자가 rpy-quarto-template 등에서 submodule로서 wiki가 포함된 경우 사용자가 이를 clone 시 포함시키는 것과 이후 프로젝트 내에서 submodule로서 wiki를 사용하는 데 필요한 절차를 정리한 것입니다.
 
-이 문서는 **프로젝트에서 wiki를 git submodule로 포함**시킨 경우,  
-클론 이후 및 작업 전·후에 반드시 수행해야 하는 절차를 정리한 것입니다.
+# Cloning with Wiki
+- Wiki 문서까지 한번에 clone할려면 아래의 clone 명령을 이용할 수 있습니다.
+```
+git clone --recurse-submodules https://github.com/RPythonStudy/rpy-quarto-template.git <프로젝트-폴더>
+```
+- wiki 문서를 수정할려면 clone/pull 이후에 master branch로 checkout해야 되며
+
 
 ---
 
