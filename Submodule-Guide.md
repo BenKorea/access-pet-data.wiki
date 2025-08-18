@@ -14,9 +14,10 @@ git clone --recurse-submodules https://github.com/RPythonStudy/rpy-quarto-templa
 
 # 원격저장소의 변경
 - submodule의 원격저장소 변경은 아래의 예시 명령에서 연결하고자 하는 wiki 주소로 변경해서 프로젝트 루트에서 실행해야 합니다.
+
 ```bash
 git submodule set-url wiki https://github.com/RPythonStudy/rpy-quarto-template-wiki.git
----
+```
 - 이렇게 해야만 .gitmodules 파일이 올바르게 업데이트됩니다.
 
 # Submodule 변경사항 푸쉬
