@@ -25,7 +25,7 @@
 - 사용자가 Wiki 문서까지 한번에 clone하기를 원한다면,
 - 아래의 clone 명령으로 한번에 clone 할 수 있습니다.
 ```
-git clone --recurse-submodules https://github.com/RPythonStudy/rpy-quarto-template.git <프로젝트-폴더>
+git clone --recurse-submodules https://github.com/RPythonStudy/rpy-quarto-template.git rpy-quarto-template
 ```
 - wiki 문서를 수정하지 않는다면 추가 작업은 필요 없습니다.
 - 하지만 추가작업을 원한다면 아래를 반드시 고려해야 합니다.
