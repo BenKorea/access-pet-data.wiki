@@ -1,17 +1,25 @@
 <!-- USER-GUIDE: 이 문서는 사용자 전용 Guide입니다. -->
 
 # 문서목적
-이 문서는 사용자가 rpy-quarto-template 등에서 submodule로서 wiki가 포함된 경우 사용자가 이를 clone 시 포함시키는 것과 이후 프로젝트 내에서 submodule로서 wiki를 사용하는 데 필요한 절차를 정리한 것입니다.
+사용자가 wiki 등의 submodule이 포함된 특정 원격저장소(=프로젝트)를 git 버전관리 방법을 설명합니다.
 
 # Cloning with Wiki
-- Wiki 문서까지 한번에 clone할려면 아래의 clone 명령을 이용할 수 있습니다.
+- Submodule(예시 wiki)과 프로젝트(예시 rpy-quarto-template)를 한번에 clone할려면 아래의 예시 명령을 이용할 수 있습니다.
+- 해당 원격저장소의 주소로 변경하시고, 원하는 <프로젝트-폴더>를 지정하세요.
 ```
 git clone --recurse-submodules https://github.com/RPythonStudy/rpy-quarto-template.git <프로젝트-폴더>
 ```
-- wiki 문서를 수정할려면 clone/pull 이후에 master branch로 checkout해야 되며
+- clone 이후 git submodule status로 확인해보면 head가 branch를 가리키지 않고 detached 되어 커밋을 가리키고 있는 상태가 될수 있습니다. 이러한 상태에서는 wiki 문서를 수정하면 버전관리가 꼬이게 되므로 wiki 폴더에 들어가서 git checkout master로 head를 master branch를 가리키도록 한 후 wiki 문서를 수정해야 합니다.
 
 
+# 원격저장소의 변경
+- submodule의 원격저장소 변경은 아래의 예시 명령에서 연결하고자 하는 wiki 주소로 변경해서 프로젝트 루트에서 실행해야 합니다.
+```bash
+git submodule set-url wiki https://github.com/RPythonStudy/rpy-quarto-template-wiki.git
 ---
+- 이렇게 해야만 .gitmodules 파일이 올바르게 업데이트됩니다.
+
+
 
 ## 1. 프로젝트 클론 직후 1회 실행
 
