@@ -6,22 +6,20 @@
 
 # Submodule 포함 저장소 클론
 
-- submodule을 포함한 저장소를 최초로 복제(clone)할 때는 아래 명령을 사용합니다.
+- submodule을 포함한 저장소를 최초로 복제(clone)할 때는 아래 예시 명령을 사용할 수 있습니다.
 
 ```bash
 git clone --recurse-submodules <원격저장소 URL> <로컬폴더명>
 ```
-
-- 예시:
-- RPythonStudy/platform-services 저장소:
+- RPythonStudy/platform-services 저장소 예시
 ```bash
 git clone --recurse-submodules https://github.com/RPythonStudy/platform-services.git platform-services
 ```
-- RPythonStudy/ai4ref 저장소:
+- RPythonStudy/ai4ref 저장소 예시
 ```bash
 git clone --recurse-submodules https://github.com/RPythonStudy/ai4ref.git ai4ref
 ```
-- RPythonStudy/ai4rm 저장소:
+- RPythonStudy/ai4rm 저장소 예시
 ```bash
 git clone --recurse-submodules https://github.com/RPythonStudy/ai4rm.git ai4rm
 ```
@@ -36,8 +34,8 @@ git checkout master
 
 # Submodule 원격 저장소 변경
 
-- submodule의 원격 저장소 URL을 변경하려면 아래 명령을 사용합니다.  
-- 반드시 프로젝트 루트에서 실행하세요.
+- submodule의 원격 저장소 URL을 변경하려면 아래 예시 명령을 사용할 수 있습니다.  
+- 프로젝트 루트에서 실행하세요.
 
 ```bash
 git submodule set-url <submodule명> <새 원격저장소 URL>
